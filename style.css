@@ -1,0 +1,139 @@
+:root {
+  --ungu: #6a0dad;
+  --ungu-tua: #580a9e;
+  --ungu-muda: #f3e8ff;
+  --ungu-card: #f9e6ff;
+  --bayangan: rgba(128, 0, 128, 0.15);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--ungu-muda);
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px var(--bayangan);
+  animation: fade .3s ease;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: var(--ungu);
+  margin-bottom: 16px;
+}
+
+p { margin-bottom: 10px; }
+
+/* Form & Input */
+.field input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  transition: 0.2s;
+}
+.field input:focus {
+  border-color: var(--ungu);
+  box-shadow: 0 0 5px var(--bayangan);
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.btn {
+  background: var(--ungu);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  min-width: 160px;
+  text-align: center;
+  transition: 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn:hover {
+  background: var(--ungu-tua);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px var(--bayangan);
+}
+
+/* Card */
+.card {
+  background: var(--ungu-card);
+  border: 1px solid #d69bdc;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+  transition: .2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px var(--bayangan);
+}
+
+/* Info */
+.info {
+  text-align: center;
+  color: #a00;
+  margin-top: 10px;
+}
+
+.timer {
+  text-align: center;
+  font-weight: bold;
+  color: var(--ungu-tua);
+  margin: 10px 0 18px;
+  font-size: 1.2rem;
+}
+
+.result {
+  text-align: center;
+  font-size: 1.3rem;
+  color: var(--ungu-tua);
+  font-weight: bold;
+}
+
+.timer {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #fff;
+  background: #6a0dad;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+/* Animasi */
+@keyframes fade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+.footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
